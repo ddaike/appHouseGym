@@ -8,7 +8,7 @@ button {
     margin: 10px;
 }
 
-h1, h2 ,p {
+h1, h2,p {
     color: rgb(255, 255, 255);
     font-weight: bold;
 }
@@ -60,4 +60,70 @@ td {
 .conteiner {
     display: flex;
     justify-content: center;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+@media screen and (max-width: 600px) {
+
+    body {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    button {
+        height: 40px;
+        width: 90px;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .wrap {
+        width: auto;
+        margin: 5px;
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .caixa {
+        width: auto;
+        margin: 5px;
+        padding: 5px;
+    }
+
+    .conteiner {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+    }
+
+    td, th {
+        padding: 5px;
+        word-break: break-word;
+    }
+
+    td {
+        height: auto;
+    }
+
+    #checkbox {
+        height: 18px;
+        width: 18px;
+    }
 }
